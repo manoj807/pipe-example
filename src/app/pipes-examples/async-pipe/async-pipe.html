@@ -1,0 +1,30 @@
+<p>async-pipe works!</p>
+
+<p>{{asyncPipe | async }}</p>
+ <p>{{eventEmitter | async }}</p>
+<button (click)="emitValue()">Next</button>
+
+<hr/>
+
+<div style="color: green" *ngIf="booleanOb | async; else elseBlock">
+    <h1>This is true block</h1>
+    <p>Lorem ipsum doll. kdvdkksd. ksk </p>
+</div>  
+
+<ng-template #elseBlock>
+
+<div style=" color: red">
+    <h1>This is false block</h1>
+    <p>Lorem ipsum doll. kdvdkksd. ksk </p>
+</div>   
+</ng-template> 
+
+<h1 *ngIf="booleanOb | async as flag">This is {{flag}}</h1>
+
+@if(booleanOb | async) {
+  <h1>This hi is true</h1>
+} @else {
+  <h1>This hin is false</h1>
+}   
+ 
+

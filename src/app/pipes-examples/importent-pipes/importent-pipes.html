@@ -1,0 +1,17 @@
+<div class="pipe-container">
+ <h2>{{name | uppercase}}</h2>
+ <h2>{{name | lowercase}}</h2>
+ <h2>{{name | titlecase}}</h2>   
+ <h2>{{name | slice:0:3}}</h2>  
+ <hr/>
+ <h1>Number Percentage, Currency Pipes</h1>
+ <h2>Item price:{{itemPrice | number: "3.2-4"}}</h2>
+<h2>Percentage of Ram is {{ramPercentage | percent : "2.1-2"}}</h2> 
+<h2>Amount is {{amount | currency : "INR" : true : "4.3-4"}}</h2>
+<h2>Amount is {{amount | currency : "INR" : false : "4.3-4"}}</h2>
+<hr/>
+<h1>Custom Pipe</h1>
+<h2>{{"Manoj Kumar is very good boy" | upper}}</h2>
+<h2>{{csDate | myDate}}</h2>
+
+ </div>   
